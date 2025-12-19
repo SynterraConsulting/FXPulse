@@ -1,0 +1,10 @@
+# Development tools 
+black 
+isort 
+flake8 
+python-dotenv 
+ 
+# Add your dependencies below 
+requests
+reportlab
+feedparser
